@@ -1,0 +1,7 @@
+  - Kimon Togrou
+  - Mads Meinert Andersen
+  - Sebastian Harvej
+  - Tobias Frehr
+  - Benjamin Østerø Højgaard
+  - Christian Falk Moustesgård
+  - Malene Hansen
